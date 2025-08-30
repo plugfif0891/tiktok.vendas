@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLUX - Vendas Dinâmicas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Removendo background watermark duplicado -->
+    <div class="background-watermark"></div>
+
+    <header class="main-header">
+        <!-- Vídeo de cabeçalho simplificado -->
+        <video class="header-video" autoplay muted loop playsinline>
+            <source src="https://v1.pinimg.com/videos/iht/expMp4/9d/1c/a3/9d1ca3cd4bcf28e87777bc6ca7dedffa_720w.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos HTML5.
+        </video>
+        
+        <div class="header-content">
+            <div class="header-nav">
+                <h1 class="brand-name">FLUX</h1>
+                <nav class="main-nav">
+                    <a href="#produtos" class="nav-link">Produtos</a>
+                    <a href="#sobre" class="nav-link">Sobre</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                    <button id="change-video-btn" class="nav-link video-btn">📹 Trocar Vídeo</button>
+                </nav>
+                <button class="hamburger-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <div class="header-main-content">
+                <h2>Inovação que <span class="highlight">Inspira</span> o Futuro.</h2>
+                <p>Descubra produtos que redefinem a tecnologia e o seu estilo de vida.</p>
+                <button class="cta-button" onclick="scrollToProducts()">Ver Produtos</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção de produtos simplificada -->
+        <section id="produtos" class="product-section">
+            <h2 class="section-title">Nossos Produtos</h2>
+            <div class="product-grid" id="product-grid">
+                <!-- Produtos carregados via JavaScript -->
+            </div>
+        </section>
+
+        <section id="sobre" class="info-section">
+            <div class="info-content">
+                <h2 class="section-title">Sobre a FLUX</h2>
+                <p>Somos uma marca dedicada a trazer o futuro para o seu presente. Combinamos design, tecnologia e inovação para criar produtos que não apenas impressionam, mas também melhoram o seu dia a dia.</p>
+            </div>
+        </section>
+
+        <section id="contato" class="social-section">
+            <h2 class="section-title">Contato</h2>
+            <div class="social-links">
+                <a href="#" class="social-icon">IG</a>
+                <a href="#" class="social-icon">FB</a>
+                <a href="#" class="social-icon">TK</a>
+                <a href="#" class="social-icon">YT</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Loading spinner simplificado -->
+    <div id="loading-spinner" class="loading-spinner">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
